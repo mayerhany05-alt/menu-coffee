@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme inline { --color-paper: var(--paper); --color-ink: var(--ink); --color-card: var(--card); --font-sans: Cairo, sans-serif; --font-script: "Great Vibes", cursive; }
+:root { --paper:#f0e4d6; --ink:#66392c; --card:#fbf6ef; }
+.dark { --paper:#221612; --ink:#ecd9c6; --card:#33221c; color-scheme:dark; }
+html { scroll-behavior:smooth; }
+body { background:var(--paper) url(/paper.webp); background-size:900px; color:var(--ink); font-family:Cairo,sans-serif; }
+.dark body, body:is(.dark *) { background-image:none; }
+.btn { @apply rounded-full bg-ink text-paper font-semibold px-4 py-2 cursor-pointer transition active:scale-95 disabled:opacity-40; }
+.icon { @apply grid place-items-center size-10 rounded-full border border-ink/30 cursor-pointer hover:bg-ink/10; }
+@media (prefers-reduced-motion:reduce) { *{ transition:none!important; scroll-behavior:auto!important; } }
