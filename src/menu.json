@@ -1,0 +1,110 @@
+[
+ {
+  "id": "coffee",
+  "ar": "القهوة",
+  "en": "Coffee",
+  "image": "/coffee.webp",
+  "items": [
+   {
+    "id": "coffee-1",
+    "ar": "إسبريسو",
+    "en": "Espresso",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "coffee-2",
+    "ar": "كابتشينو",
+    "en": "Cappuccino",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "coffee-3",
+    "ar": "كافيه لاتيه",
+    "en": "Café Latte",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "coffee-4",
+    "ar": "قهوة تركي",
+    "en": "Turkish Coffee",
+    "price": 20,
+    "options": []
+   }
+  ]
+ },
+ {
+  "id": "bakery",
+  "ar": "مخبوزات",
+  "en": "Bakery",
+  "image": "/bakery.webp",
+  "items": [
+   {
+    "id": "bakery-1",
+    "ar": "كرواسون",
+    "en": "Croissant",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "bakery-2",
+    "ar": "باتيه",
+    "en": "Pâté",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "bakery-3",
+    "ar": "مافن",
+    "en": "Muffin",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "bakery-4",
+    "ar": "كوكيز",
+    "en": "Cookies",
+    "price": 20,
+    "options": []
+   }
+  ]
+ },
+ {
+  "id": "sweets",
+  "ar": "حلويات",
+  "en": "Desserts",
+  "image": "/sweets.webp",
+  "items": [
+   {
+    "id": "sweets-1",
+    "ar": "شوكليت كيك",
+    "en": "Chocolate Cake",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "sweets-2",
+    "ar": "مولتن كيك",
+    "en": "Molten Cake",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "sweets-3",
+    "ar": "تشيز كيك",
+    "en": "Cheesecake",
+    "price": 20,
+    "options": []
+   },
+   {
+    "id": "sweets-4",
+    "ar": "انجلش كيك",
+    "en": "English Cake",
+    "price": 20,
+    "options": []
+   }
+  ]
+ }
+]
